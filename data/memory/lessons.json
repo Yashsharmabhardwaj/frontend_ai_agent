@@ -1,0 +1,167 @@
+[
+  {
+    "id": "seed-1",
+    "category": "error",
+    "intent_keywords": [
+      "react",
+      "vite"
+    ],
+    "framework": "react",
+    "tier": 2,
+    "rule": "Use Vite, NOT create-react-app/react-scripts. CRA is deprecated and slow.",
+    "examples": [
+      "package.json must have 'dev: vite' not 'start: react-scripts start'"
+    ],
+    "created_at": 1780151057409,
+    "triggered_count": 0,
+    "last_triggered": 0
+  },
+  {
+    "id": "seed-2",
+    "category": "pattern",
+    "intent_keywords": [
+      "portfolio",
+      "developer"
+    ],
+    "framework": "*",
+    "tier": 2,
+    "rule": "Reject indigo/purple as accent for portfolios \u2014 overused AI default. Pick warm coral, electric teal, acid lime, or deep rose.",
+    "examples": [
+      "#6366f1 indigo BANNED for portfolios"
+    ],
+    "created_at": 1780151057409,
+    "triggered_count": 0,
+    "last_triggered": 0
+  },
+  {
+    "id": "seed-3",
+    "category": "error",
+    "intent_keywords": [
+      "webgl",
+      "canvas",
+      "three.js"
+    ],
+    "framework": "*",
+    "tier": 4,
+    "rule": "WebGL canvas opacity must be \u2264 0.5. Content sections need backdrop-filter: blur(12px) or text becomes unreadable.",
+    "examples": [
+      "Canvas at full opacity with text on top = unreadable"
+    ],
+    "created_at": 1780151057409,
+    "triggered_count": 0,
+    "last_triggered": 0
+  },
+  {
+    "id": "seed-4",
+    "category": "validation",
+    "intent_keywords": [
+      "large",
+      "ecommerce",
+      "clone"
+    ],
+    "framework": "*",
+    "tier": 3,
+    "rule": "Large projects (>20K tokens) should use chunked generation, not single-shot. Single-shot truncates at the SVG icon paths.",
+    "examples": [
+      "Flipkart clone single-shot \u2192 TrashIcon SVG path cut off mid-stroke"
+    ],
+    "created_at": 1780151057409,
+    "triggered_count": 0,
+    "last_triggered": 0
+  },
+  {
+    "id": "seed-5",
+    "category": "pattern",
+    "intent_keywords": [
+      "todo",
+      "form",
+      "simple"
+    ],
+    "framework": "*",
+    "tier": 0,
+    "rule": "Tier 0 utility apps must NOT include GSAP, Three.js, particles, or custom cursor. 3D/WebGL intents always use tier 4+.",
+    "examples": [
+      "'Build a todo app' should be 5 files max, not 15"
+    ],
+    "created_at": 1780151057409,
+    "triggered_count": 0,
+    "last_triggered": 0
+  },
+  {
+    "id": "seed-8",
+    "category": "error",
+    "intent_keywords": [
+      "3d",
+      "webgl",
+      "three.js",
+      "gltf",
+      "glb",
+      "react three"
+    ],
+    "framework": "*",
+    "tier": 4,
+    "rule": "Never emit placeholder .glb/.jpg/.mp3 text files. Use CDN model URLs (Khronos samples) or procedural @react-three/drei geometry.",
+    "examples": [
+      "watch.glb containing '<This is a binary GLB' breaks useGLTF"
+    ],
+    "created_at": 1780151057409,
+    "triggered_count": 0,
+    "last_triggered": 0
+  },
+  {
+    "id": "seed-6",
+    "category": "error",
+    "intent_keywords": [
+      "multi-file",
+      "react",
+      "vue"
+    ],
+    "framework": "*",
+    "tier": 2,
+    "rule": "Multi-file output: ALL files in ONE code fence with '// FILE: path' markers. Do NOT wrap each file in its own ``` fence.",
+    "examples": [
+      "```jsx\\n// FILE: ...\\n```\\n```jsx\\n// FILE: ...\\n``` is WRONG"
+    ],
+    "created_at": 1780151057409,
+    "triggered_count": 0,
+    "last_triggered": 0
+  },
+  {
+    "id": "seed-7",
+    "category": "pattern",
+    "intent_keywords": [
+      "serif",
+      "premium",
+      "luxury"
+    ],
+    "framework": "*",
+    "tier": 2,
+    "rule": "Reject Fraunces and Instrument_Serif as default serif (AI-tell). Use PP Editorial New, GT Sectra, Cormorant Garamond, or Reckless Neue instead.",
+    "examples": [
+      "Every premium brief defaulting to Fraunces = AI slop"
+    ],
+    "created_at": 1780151057409,
+    "triggered_count": 0,
+    "last_triggered": 0
+  },
+  {
+    "id": "learned-1a947a77",
+    "category": "error",
+    "intent_keywords": [
+      "world-class",
+      "ultra-luxury",
+      "formula",
+      "racing",
+      "website"
+    ],
+    "framework": "react",
+    "tier": 0,
+    "rule": "Always validate bracket/brace balance before completing output. Common cause: unclosed JSX or template literal.",
+    "examples": [
+      "Extra closing braces (1 extra close); Extra closing parentheses (3 extra close)"
+    ],
+    "created_at": 1780151689684,
+    "triggered_count": 0,
+    "last_triggered": 0
+  }
+]
